@@ -1,0 +1,22 @@
+Advantages of Nano text editor:
+*Nano Provides more feature than PICO
+*colored Text for Writing scripting languages Example:C,C++,Scripting Perl ..Etc
+*Smoothing scrolling
+*Simple Control Keys
+*Regular Expression support to Search Text in file
+*Multiple Buffers to Do Undo and edit text
+
+here up down right left arrow keys for moving curser position.
+Crtl+A is used to go staring of the line
+Crtl+E is used to go ending of the line
+Alt+9 is used to go staring of the paragraph
+Alt+0 is used to go ending  of the paragraph
+Crtl+Spacebar to move curser word by word
+Crtl+P and Crtl+N for moving between upper and lower line
+to copy any line press Alt+6
+to past the  line press Alt+u or f10
+to delete crtl+d 
+to exit from editor F2
+
+to edit nono editor properties 
+#nano /etc/nanorc             *here you can edit language,color 
